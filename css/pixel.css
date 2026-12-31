@@ -1,0 +1,158 @@
+:root{--ink:#1b1b3a;--line:#1b1b3a;--lime:#ffd84d;--lilac:#c9bbff;--green:#4ee6a0;--pink:#ff6b9d}
+*{border-radius:0!important}
+body,input,select,button,.btn{font-family:'Pixelify Sans',monospace!important}
+body{font-size:17px}
+h1,.hero h1,.card.wide h2,.logo,aside .logo{font-family:'Press Start 2P',monospace!important;letter-spacing:0;line-height:1.6}
+h1{font-size:clamp(18px,2.6vw,28px)}
+.hero h1{font-size:clamp(22px,4.6vw,58px)}
+.logo,aside .logo{font-size:15px}
+.pill{background:var(--pink);color:var(--ink);font-family:'Pixelify Sans',monospace!important;padding:.7em 1em;border:4px solid var(--ink);box-shadow:6px 6px 0 var(--ink)}
+.landing,.app,.shell main{background-color:#f3efff;background-image:linear-gradient(#e3dcff 2px,transparent 2px),linear-gradient(90deg,#e3dcff 2px,transparent 2px);background-size:28px 28px}
+.card,.answer-card,.shell main>section,textarea,input,select{border:3px solid var(--ink)}
+.card,.answer-card,.shell main>section{box-shadow:6px 6px 0 var(--ink)}
+.btn,.room-controls button{border:3px solid var(--ink)!important;box-shadow:4px 4px 0 var(--ink)}
+.btn:hover,.room-controls button:not(:disabled):hover{transform:translate(2px,2px);box-shadow:2px 2px 0 var(--ink)}
+.btn.ghost{background:#fff}
+.btn.dark,.room-controls .secondary-btn:not(#previousBtn):not(#nextBtn){background:#7c5cff!important}
+aside{background:var(--ink)}
+aside nav a{border:3px solid transparent}
+aside nav a:hover{border-color:var(--lilac)}
+aside nav a.on{background:var(--lime);border-color:#fff}
+.btn.logout{box-shadow:none;border-color:#fff!important}
+.btn.logout:hover,.btn.logout:focus-visible{background:#d92d20;border-color:#d92d20!important}
+.cards:not(.four):not(.two) .card:nth-child(2){background:#bdf5da}
+.cards:not(.four):not(.two) .card:nth-child(3){background:#ffd0e0}
+.cards.two{grid-template-columns:1fr 1fr;margin-top:8px}
+.chips{display:flex;flex-wrap:wrap;gap:14px;margin-top:16px}
+.card.dark{background:#7c5cff}
+.bot{width:96px;height:112px;flex:none}
+.card.wide h2{flex:1;min-width:220px;font-size:clamp(17px,2.2vw,26px)}
+.track{height:18px;border:3px solid var(--ink)}
+#progressFill{background:repeating-linear-gradient(90deg,var(--green) 0 14px,#fff 14px 18px)}
+.timer{border:3px solid var(--ink)}
+.strip{border-top:3px dashed var(--ink)}
+textarea,.answer-card p,.answer-card li,.shell main>section p,.shell main>section li{font-family:system-ui,sans-serif!important}
+@media(max-width:760px){.cards.two{grid-template-columns:1fr}}
+/* floating sidebar */
+.shell { background: transparent; grid-template-columns: 280px 1fr; }
+.shell main { background-color: transparent; background-image: none; }
+
+aside {
+  margin: 18px 0 18px 18px;
+  height: calc(100vh - 36px);
+  top: 18px;
+  padding: 0 16px 16px;
+  background: #fff;
+  color: var(--ink);
+  border: 3px solid var(--ink);
+  box-shadow: 6px 6px 0 var(--ink);
+}
+
+/* purple title bar */
+aside .logo {
+  margin: 0 -16px 22px;
+  padding: 22px 16px;
+  text-align: center;
+  font-size: 14px;
+  background: #7c5cff;
+  color: #fff;
+  border-bottom: 3px solid var(--ink);
+}
+
+aside nav { gap: 12px; }
+aside nav a { display: flex; align-items: center; gap: 12px; border-color: transparent; }
+aside nav a::before { content: ""; width: 12px; height: 12px; background: var(--lilac); }
+aside nav a:hover { border-color: var(--ink); }
+aside nav a.on { background: var(--lime); border-color: var(--ink); box-shadow: 4px 4px 0 var(--ink); }
+aside nav a.on::before { background: var(--pink); }
+
+.me { justify-items: stretch; border-top: 3px dashed var(--ink); padding-top: 16px; }
+.btn.logout { color: var(--ink); border-color: var(--ink) !important; }
+
+@media (max-width: 760px) {
+  .shell { background: transparent; }
+  aside { margin: 12px; height: auto; }
+}
+/* past interviews panel */
+.shell:has(.history-panel) { grid-template-columns: 280px 260px 1fr; }
+.history { flex: 1; min-height: 0; overflow-y: auto; display: flex; flex-direction: column; gap: 12px; padding: 0 6px 6px 0; }
+.history .btn { flex-shrink: 0; font-size: 14px; padding: 10px; }
+
+@media (max-width: 1100px) {
+  .shell:has(.history-panel) { grid-template-columns: 210px 210px 1fr; }
+  .shell:has(.history-panel) .cards { grid-template-columns: 1fr; }
+}
+
+@media (max-width: 760px) {
+  .history { max-height: 220px; }
+}
+/* history list */
+.history-item { display: block; flex-shrink: 0; padding: 10px; text-decoration: none; color: var(--ink); border: 3px solid var(--ink); }
+.history-item strong, .history-item small { display: block; overflow-wrap: anywhere; }
+.history-item:hover, .history-item:focus-visible { background: var(--lime); }
+
+/* compact menu on phones */
+@media (max-width: 760px) {
+  .shell { display: block; }
+
+  .shell aside {
+    display: grid;
+    grid-template-columns: 1fr auto;
+    align-items: center;
+    gap: 10px;
+    position: static;
+    height: auto;
+    margin: 10px;
+    padding: 10px;
+  }
+  .shell aside .logo {
+    grid-area: 1 / 1;
+    margin: 0;
+    padding: 8px;
+    font-size: 11px;
+    text-align: left;
+  }
+  .shell aside .me {
+    grid-area: 1 / 2;
+    margin: 0;
+    padding: 0;
+    border: 0;
+  }
+  .shell aside .btn.logout { padding: 6px 12px; font-size: 14px; }
+
+  .shell aside nav {
+    grid-area: 2 / 1 / 3 / 3;
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 6px;
+  }
+  .shell aside nav a {
+    justify-content: center;
+    text-align: center;
+    padding: 8px 4px;
+    font-size: 13px;
+  }
+  .shell aside nav a::before { display: none; }
+
+  .shell main { padding: 14px; min-height: 0; }
+  .shell main h1 { margin-bottom: 16px; }
+}
+/* phones: menu on top, history at the bottom */
+@media (max-width: 760px) {
+  .shell { display: flex !important; flex-direction: column; }
+  .shell > aside:not(.history-panel) { order: 1; }
+  .shell > main { order: 2; }
+  .shell > aside.history-panel {
+    order: 3;
+    display: block !important;
+    position: static !important;
+    width: auto;
+    height: auto !important;
+    margin: 10px !important;
+    padding: 14px !important;
+  }
+  .shell > aside.history-panel .logo {
+    margin: 0 0 12px;
+    text-align: left;
+  }
+}

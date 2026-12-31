@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Interview | InterviewAI</title>
+<link href="https://fonts.googleapis.com/css2?family=Pixelify+Sans:wght@400;600;700&family=Press+Start+2P&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../css/app.css">
+<script src="../js/interview.js" defer></script>
+<link rel="stylesheet" href="../css/pixel.css">
+</head>
+<body class="app">
+<header class="nav"><a class="logo" href="dashboard.html">InterviewAI</a><div class="timer" id="timer">10:00</div></header>
+<main class="room">
+<div class="meta"><span id="roleDisplay"></span><span>Question <b id="questionNumber">1</b> of <b id="totalQuestions">5</b></span></div>
+<div class="track"><div id="progressFill"></div></div>
+<h1 id="questionText">Preparing your question...</h1>
+<section class="answer-card"><textarea id="answerInput" aria-label="Your answer" placeholder="Type your answer"></textarea>
+<div class="meta"><span id="wordCount">0 words</span><span id="answerStatus">Not saved</span></div></section>
+<div class="room-controls"><button type="button" class="secondary-btn" id="previousBtn">Previous</button><button type="button" class="secondary-btn" id="nextBtn">Next question</button><button type="button" class="end-btn" id="endInterviewBtn">End interview</button></div>
+</main>
+</body>
+</html>

@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>New interview | InterviewAI</title>
+        <link
+            href="https://fonts.googleapis.com/css2?family=Pixelify+Sans:wght@400;600;700&family=Press+Start+2P&display=swap"
+            rel="stylesheet">
+        <link rel="stylesheet" href="../css/app.css">
+        <script src="../js/interview.js" defer="defer"></script>
+        <script src="../js/dashboard.js" defer="defer"></script>
+        <link rel="stylesheet" href="../css/pixel.css">
+    </head>
+    <body class="app">
+        <div class="shell">
+            <aside>
+                <a class="logo" href="dashboard.html">InterviewAI</a>
+                <nav>
+                    <a href="dashboard.html">Dashboard</a>
+                    <a href="interview-setup.html" class="on">New interview</a>
+                    
+                </nav>
+                <div class="me">
+                    <button id="logoutBtn" class="btn logout">Log out</button>
+                </div>
+            </aside>
+            <main>
+                <h1>New interview</h1>
+                <form id="interviewSetupForm" class="card form">
+                    <label>Job role<input id="jobRole" placeholder="e.g. Python Developer" required="required"></label>
+                    <label>Interview type<select id="interviewType" required="required">
+                            <option value="">Select</option>
+                            <option value="Technical">Technical</option>
+                            <option value="HR">HR</option>
+                            <option value="Behavioral">Behavioral</option>
+                            <option value="Mixed">Mixed</option>
+                        </select>
+                    </label>
+                    <label>Experience level<select id="experience" required="required">
+                            <option value="">Select</option>
+                            <option value="Fresher">Fresher</option>
+                            <option value="Beginner">Beginner</option>
+                            <option value="Intermediate">Intermediate</option>
+                            <option value="Experienced">Experienced</option>
+                        </select>
+                    </label>
+                    <label>Difficulty<select id="difficulty" required="required">
+                            <option value="">Select</option>
+                            <option value="Easy">Easy</option>
+                            <option value="Medium">Medium</option>
+                            <option value="Hard">Hard</option>
+                        </select>
+                    </label>
+                    <label>Duration<select id="duration" required="required">
+                            <option value="5">5 minutes</option>
+                            <option value="10" selected="selected">10 minutes</option>
+                            <option value="15">15 minutes</option>
+                            <option value="20">20 minutes</option>
+                        </select>
+                    </label>
+                    <button type="submit" class="btn dark">Start interview</button>
+                </form>
+            </main>
+        </div>
+    </body>
+</html>

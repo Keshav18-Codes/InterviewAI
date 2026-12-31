@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>Report | InterviewAI</title>
+        <link
+            href="https://fonts.googleapis.com/css2?family=Pixelify+Sans:wght@400;600;700&family=Press+Start+2P&display=swap"
+            rel="stylesheet">
+        <link rel="stylesheet" href="../css/app.css">
+        <script src="../js/interview.js" defer="defer"></script>
+        <script src="../js/dashboard.js" defer="defer"></script>
+        <link rel="stylesheet" href="../css/pixel.css">
+    </head>
+    <body class="app">
+        <div class="shell">
+            <aside>
+                <a class="logo" href="dashboard.html">InterviewAI</a>
+                <nav>
+                    <a href="dashboard.html">Dashboard</a>
+                    <a href="interview-setup.html">New interview</a>
+                    
+                </nav>
+                <div class="me">
+                    <button id="logoutBtn" class="btn logout">Log out</button>
+                </div>
+            </aside>
+            <main>
+                <h1>Interview report</h1>
+                <div class="cards four">
+                    <div class="card">
+                        <h2>Role</h2>
+                        <strong id="reportRole">–</strong>
+                    </div>
+                    <div class="card">
+                        <h2>Type</h2>
+                        <strong id="reportType">–</strong>
+                    </div>
+                    <div class="card">
+                        <h2>Duration</h2>
+                        <strong id="reportDuration">–</strong>
+                    </div>
+                    <div class="card">
+                        <h2>Answered</h2>
+                        <strong id="reportAnswered">–</strong>
+                    </div>
+                </div>
+            </main>
+        </div>
+    </body>
+</html>
