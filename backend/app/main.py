@@ -16,14 +16,14 @@ app.include_router(interview.router)
 
 app.add_middleware(
     CORSMiddleware,
-        allow_origins=[
+    allow_origins=[
         "http://localhost:5500",
         "http://127.0.0.1:5500",
-        os.getenv("FRONTEND_URL", "http://localhost:5500"),
+        "https://sparkling-crostata-22275d.netlify.app",
     ],
     allow_credentials=True,
     allow_methods=["*"],
-    allow_headers=["*"]
+    allow_headers=["*"],
 )
 
 Base.metadata.create_all(bind=engine)
